@@ -1,16 +1,16 @@
 Welcome to the lox wiki!
 
-# requirement and installation
+# Requirement and Installation
 
 
-# lom.lua
+# Module: lom.lua
 
 ## Usage
 
 
 
-# us.lua
+# Module: us.lua
 
-# XmlObject
+# Module: XmlObject
 
-# lsmp
+# Module: lsmp
